@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #0a0a0f;
+  --bg2: #111118;
+  --bg3: #16161f;
+  --bg4: #1c1c28;
+  --border: #ffffff12;
+  --border2: #ffffff20;
+  --border3: #ffffff35;
+  --text: #f0f0f5;
+  --text2: #9090a8;
+  --text3: #505068;
+  --green: #00e5a0;
+  --green2: #00b37d;
+  --green-bg: #00e5a010;
+  --amber: #f5a623;
+  --amber-bg: #f5a62312;
+  --red: #ff4d6d;
+  --red-bg: #ff4d6d12;
+  --blue: #4d9fff;
+  --blue-bg: #4d9fff12;
+  --mono: 'JetBrains Mono', monospace;
+  --display: 'Syne', sans-serif;
+  --radius: 10px;
+  --radius-sm: 6px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--display);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: var(--display);
+  cursor: pointer;
+}
+
+textarea, input {
+  font-family: var(--mono);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg2); }
+::-webkit-scrollbar-thumb { background: var(--border3); border-radius: 3px; }

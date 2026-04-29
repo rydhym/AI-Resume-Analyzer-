@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Maven local install
+backend/.maven/
+backend/.maven-download.zip
+
+# Build output
+backend/target/
+frontend/build/
+
+# H2 Database files
+backend/data/
+*.db
+*.mv.db
+*.trace.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.local
+backend/.env
+
+# Logs
+*.log
+npm-debug.log*

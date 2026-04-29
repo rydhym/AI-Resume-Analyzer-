@@ -1,0 +1,115 @@
+{
+  "programming_languages": [
+    "Java", "Python", "JavaScript", "TypeScript", "C++", "C#", "C", "Go", "Rust",
+    "Kotlin", "Swift", "Ruby", "PHP", "Scala", "R", "MATLAB", "Perl", "Dart",
+    "Objective-C", "Shell", "Bash", "PowerShell", "Groovy", "Lua", "Haskell",
+    "Elixir", "Clojure", "F#", "Assembly", "COBOL", "Fortran", "Julia",
+    "Visual Basic", "VB.NET", "ABAP", "Apex", "Solidity"
+  ],
+  "web_frontend": [
+    "HTML", "CSS", "React", "Angular", "Vue.js", "Svelte", "Next.js", "Nuxt.js",
+    "jQuery", "Bootstrap", "Tailwind CSS", "Material UI", "Chakra UI",
+    "Sass", "LESS", "Webpack", "Vite", "Redux", "MobX", "Zustand",
+    "Three.js", "D3.js", "Chart.js", "Gatsby", "Remix", "Astro",
+    "Storybook", "Figma", "Responsive Design", "Web Accessibility", "PWA"
+  ],
+  "web_backend": [
+    "Node.js", "Express", "Spring Boot", "Django", "Flask", "FastAPI",
+    "Ruby on Rails", "ASP.NET", "Laravel", "Symfony", "NestJS",
+    "GraphQL", "REST API", "gRPC", "WebSocket", "OAuth", "JWT",
+    "Microservices", "Serverless", "API Gateway", "Swagger", "OpenAPI",
+    "Hibernate", "JPA", "Sequelize", "Prisma", "TypeORM",
+    "Spring MVC", "Spring Security", "Spring Data", "Spring Cloud"
+  ],
+  "databases": [
+    "MySQL", "PostgreSQL", "MongoDB", "SQLite", "Oracle", "SQL Server",
+    "Redis", "Cassandra", "DynamoDB", "Firebase", "Firestore",
+    "Elasticsearch", "Neo4j", "CouchDB", "MariaDB", "InfluxDB",
+    "Supabase", "PlanetScale", "CockroachDB", "Amazon RDS",
+    "SQL", "NoSQL", "PL/SQL", "T-SQL", "Database Design",
+    "Data Modeling", "ETL", "Data Warehousing", "H2 Database"
+  ],
+  "cloud_devops": [
+    "AWS", "Azure", "GCP", "Google Cloud", "Docker", "Kubernetes",
+    "Terraform", "Ansible", "Jenkins", "GitHub Actions", "GitLab CI",
+    "CircleCI", "Travis CI", "CI/CD", "Nginx", "Apache",
+    "AWS Lambda", "AWS S3", "AWS EC2", "AWS ECS", "AWS CloudFormation",
+    "Azure DevOps", "Azure Functions", "Heroku", "Vercel", "Netlify",
+    "DigitalOcean", "Linux", "Ubuntu", "CentOS", "Helm",
+    "Prometheus", "Grafana", "ELK Stack", "Datadog", "New Relic",
+    "Load Balancing", "Auto Scaling", "Infrastructure as Code"
+  ],
+  "data_science_ml": [
+    "Machine Learning", "Deep Learning", "Natural Language Processing", "NLP",
+    "Computer Vision", "TensorFlow", "PyTorch", "Keras", "Scikit-learn",
+    "Pandas", "NumPy", "SciPy", "Matplotlib", "Seaborn",
+    "OpenCV", "NLTK", "SpaCy", "Hugging Face", "Transformers",
+    "Neural Networks", "CNN", "RNN", "LSTM", "GAN",
+    "Random Forest", "XGBoost", "LightGBM", "CatBoost", "SVM",
+    "Reinforcement Learning", "Transfer Learning", "Feature Engineering",
+    "Data Visualization", "Tableau", "Power BI", "Jupyter", "Colab",
+    "Big Data", "Hadoop", "Spark", "Apache Kafka", "Apache Flink",
+    "Data Mining", "Statistical Analysis", "A/B Testing", "MLOps",
+    "LLM", "GPT", "BERT", "Generative AI", "Prompt Engineering",
+    "RAG", "LangChain", "Vector Database"
+  ],
+  "mobile_development": [
+    "Android", "iOS", "React Native", "Flutter", "Xamarin",
+    "SwiftUI", "Jetpack Compose", "Kotlin Multiplatform",
+    "Android Studio", "Xcode", "Firebase", "Push Notifications",
+    "Mobile UI", "App Store", "Google Play", "Expo",
+    "Capacitor", "Ionic", "Cordova", "Progressive Web App"
+  ],
+  "testing_qa": [
+    "Unit Testing", "Integration Testing", "JUnit", "Mockito", "TestNG",
+    "Selenium", "Cypress", "Playwright", "Jest", "Mocha", "Chai",
+    "Pytest", "Robot Framework", "Appium", "Postman",
+    "Test Driven Development", "TDD", "BDD", "Cucumber",
+    "Performance Testing", "JMeter", "Gatling", "Load Testing",
+    "Code Review", "Static Analysis", "SonarQube", "Quality Assurance"
+  ],
+  "tools_platforms": [
+    "Git", "GitHub", "GitLab", "Bitbucket", "SVN",
+    "JIRA", "Confluence", "Trello", "Asana", "Notion", "Slack",
+    "VS Code", "IntelliJ IDEA", "Eclipse", "Visual Studio",
+    "Postman", "Insomnia", "Charles Proxy", "Fiddler",
+    "Maven", "Gradle", "npm", "Yarn", "pip", "Homebrew",
+    "Figma", "Adobe XD", "Sketch", "Photoshop", "Illustrator",
+    "Joomla", "WordPress", "Shopify", "Magento",
+    "SAP", "Salesforce", "ServiceNow", "Power Automate"
+  ],
+  "security": [
+    "Cybersecurity", "Network Security", "Information Security",
+    "Penetration Testing", "Ethical Hacking", "OWASP",
+    "Encryption", "SSL/TLS", "SSH", "VPN", "Firewall",
+    "Identity Management", "Access Control", "RBAC",
+    "Security Audit", "Vulnerability Assessment", "SOC",
+    "SIEM", "Compliance", "GDPR", "HIPAA", "ISO 27001",
+    "Wireshark", "Metasploit", "Nmap", "Burp Suite", "Kali Linux"
+  ],
+  "methodologies": [
+    "Agile", "Scrum", "Kanban", "Waterfall", "Lean",
+    "DevOps", "SRE", "SDLC", "Design Patterns", "SOLID Principles",
+    "Object Oriented Programming", "OOP", "Functional Programming",
+    "Domain Driven Design", "Event Driven Architecture",
+    "Clean Architecture", "MVC", "MVVM", "MVP",
+    "System Design", "Technical Architecture", "API Design"
+  ],
+  "soft_skills": [
+    "Leadership", "Communication", "Teamwork", "Problem Solving",
+    "Critical Thinking", "Time Management", "Project Management",
+    "Presentation Skills", "Public Speaking", "Mentoring",
+    "Collaboration", "Adaptability", "Creativity", "Innovation",
+    "Decision Making", "Conflict Resolution", "Negotiation",
+    "Analytical Thinking", "Strategic Planning", "Stakeholder Management",
+    "Cross-functional", "Self-motivated", "Detail Oriented",
+    "Customer Focus", "Business Analysis", "Requirements Gathering"
+  ],
+  "certifications_keywords": [
+    "AWS Certified", "Azure Certified", "Google Cloud Certified",
+    "PMP", "CISSP", "CEH", "CompTIA", "Cisco", "CCNA",
+    "Scrum Master", "Product Owner", "Six Sigma",
+    "ITIL", "Certified Kubernetes", "CKA", "CKAD",
+    "Oracle Certified", "Salesforce Certified", "HubSpot"
+  ]
+}
